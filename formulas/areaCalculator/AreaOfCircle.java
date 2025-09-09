@@ -18,5 +18,7 @@ public class AreaOfCircle{
         double area   = Math.PI * radius * radius;
 
         System.out.println("Area of the Circle: " + df.format(area));
+        
+        sc.close();
     }
 }

@@ -20,5 +20,6 @@ public static void main(String[] args){
         float area = side * side;
 
         System.out.println("Area of the Square: " + df.format(area));
+        sc.close();
     }
 }
