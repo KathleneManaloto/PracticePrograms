@@ -23,5 +23,7 @@ public class AreaOfRectangle {
         float area = length * width;
 
         System.out.println("Area of the rectangle: " + df.format(area));
+
+        sc.close();
     }
 }
