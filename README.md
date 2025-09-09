@@ -1,7 +1,7 @@
 # 🖥️ Java Challenges Repository  
 
 Welcome to my **Java Challenges** repository! 🚀  
-This project is a collection of **Java programming activities, coding problems, and small projects** that I created to **practice, apply, and improve my programming skills**.  
+This repository is a collection of **Java programming activities, coding problems, and small projects** that I created to **practice, apply, and improve my programming skills**.  
 
 ---
 
